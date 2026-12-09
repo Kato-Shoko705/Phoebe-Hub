@@ -19110,8 +19110,98 @@
       "isGif": true,
       "hot": 0,
       "tags": []
+    },
+    {
+      "id": 1265,
+      "title": "菲比打鸡",
+      "url": "images/菲比打鸡.gif",
+      "category": [
+        "gif",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-08",
+      "isGif": true,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1266,
+      "title": "富婆菲比",
+      "url": "images/富婆菲比.gif",
+      "category": [
+        "gif",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-08",
+      "isGif": true,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1267,
+      "title": "兰州拉面菲比",
+      "url": "images/兰州拉面菲比.gif",
+      "category": [
+        "gif",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-08",
+      "isGif": true,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1268,
+      "title": "打游戏一定要打得很厉害吗",
+      "url": "images/打游戏一定要打得很厉害吗.jpg",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-08",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1269,
+      "title": "已完全失业",
+      "url": "images/已完全失业.jpg",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-08",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1270,
+      "title": "饶了我吧",
+      "url": "images/饶了我吧.jpg",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-08",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
     }
   ],
   "pending": [],
-  "nextId": 1265
+  "nextId": 1271
 }
