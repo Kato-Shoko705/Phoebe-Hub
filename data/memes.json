@@ -18990,8 +18990,68 @@
       "isGif": true,
       "hot": 0,
       "tags": []
+    },
+    {
+      "id": 1256,
+      "title": "对的对的",
+      "url": "images/对的对的.jpg",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-07",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1257,
+      "title": "鸽比凿腿",
+      "url": "images/鸽比凿腿.gif",
+      "category": [
+        "gif",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-07",
+      "isGif": true,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1258,
+      "title": "为什么要这样对我",
+      "url": "images/为什么要这样对我.jpg",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-07",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1259,
+      "title": "菲比嗷呜",
+      "url": "images/菲比嗷呜.jpg",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-07",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
     }
   ],
   "pending": [],
-  "nextId": 1256
+  "nextId": 1260
 }
