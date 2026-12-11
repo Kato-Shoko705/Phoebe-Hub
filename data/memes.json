@@ -19425,8 +19425,23 @@
       "isGif": true,
       "hot": 0,
       "tags": []
+    },
+    {
+      "id": 1286,
+      "title": "菲比喝咖啡",
+      "url": "images/菲比喝咖啡.jpg",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-10",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
     }
   ],
   "pending": [],
-  "nextId": 1286
+  "nextId": 1287
 }
