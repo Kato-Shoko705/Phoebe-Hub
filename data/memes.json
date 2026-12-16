@@ -19650,8 +19650,83 @@
       "isGif": false,
       "hot": 0,
       "tags": []
+    },
+    {
+      "id": 1301,
+      "title": "菲比骑猪",
+      "url": "images/菲比骑猪.gif",
+      "category": [
+        "gif",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-16",
+      "isGif": true,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1302,
+      "title": "蛆爬菲比",
+      "url": "images/蛆爬菲比.gif",
+      "category": [
+        "gif",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-16",
+      "isGif": true,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1303,
+      "title": "财神糯糯",
+      "url": "images/财神糯糯.png",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-16",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1304,
+      "title": "财神菲比",
+      "url": "images/财神菲比.png",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-16",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1305,
+      "title": "财神菲八",
+      "url": "images/财神菲八.png",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-16",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
     }
   ],
   "pending": [],
-  "nextId": 1301
+  "nextId": 1306
 }
