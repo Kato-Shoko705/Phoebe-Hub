@@ -19920,8 +19920,98 @@
       "isGif": true,
       "hot": 0,
       "tags": []
+    },
+    {
+      "id": 1319,
+      "title": "菲比抱头哭",
+      "url": "images/菲比抱头哭.gif",
+      "category": [
+        "gif",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-15",
+      "isGif": true,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1320,
+      "title": "已完全湿润动图",
+      "url": "images/已完全湿润动图.gif",
+      "category": [
+        "gif",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-15",
+      "isGif": true,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1321,
+      "title": "脏脸菲比",
+      "url": "images/脏脸菲比.jpg",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-15",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1322,
+      "title": "圣诞菲比",
+      "url": "images/圣诞菲比_2.png",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-15",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1323,
+      "title": "彪马菲比",
+      "url": "images/彪马菲比.png",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-15",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
+    },
+    {
+      "id": 1324,
+      "title": "新年菲比",
+      "url": "images/新年菲比.jpg",
+      "category": [
+        "static",
+        "cute"
+      ],
+      "views": 0,
+      "downloads": 0,
+      "date": "2026-12-15",
+      "isGif": false,
+      "hot": 0,
+      "tags": []
     }
   ],
   "pending": [],
-  "nextId": 1319
+  "nextId": 1325
 }
